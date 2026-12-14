@@ -1,85 +1,37 @@
 # Hi, I'm Nate Guy 👋
 
-### Full-Stack Developer & AI Builder
+**Full-stack software engineer focused on AI agents and applied AI**
 
-I build web apps, enterprise platforms, and AI-powered tools — with a focus on making technology feel simple and human. Currently working at a web agency, shipping everything from marketing sites to complex enterprise systems, with a growing focus on AI tools and workflows.
+I've spent 14+ years building for the web, from projects for GE and the NFL to software for global pharmaceutical teams. Today I build research tools for AI agents. I also design apps that let people use AI without writing a prompt.
 
----
+[Portfolio](https://llamakid.com) · [LinkedIn](https://www.linkedin.com/in/nathanguy/) · [Email](mailto:thatn8guy@gmail.com)
 
-## 🤖 What I'm Building With AI
+## What I'm building with AI
 
-I'm deep into practical AI right now — not the hype, the real work:
+### Tools for AI agents
 
-- **Context Engineering** — structuring prompts and data so AI actually works reliably
-- **MCP Servers** — built custom servers including an App Store & market research tool
-- **Custom GPTs** — purpose-built AI tools for specific workflows
-- **Plain-English AI Tools** — making AI usable for people who don't know what a prompt is
+I build custom Model Context Protocol (MCP) servers, including one for App Store and market research. The part I enjoy most is deciding what context an agent needs, which tools it can call, and how to structure the data it gets back.
 
----
+### [Clearly, AI](https://learnaiclearly.com)
 
-## 🚀 Featured Projects
+I built an AI school with 150 lessons across five courses and a set of tools people can use right away. One lets you paste a confusing email and get a plain-English summary, key takeaways, and a suggested reply.
 
-### [Clearly, AI](https://learnaiclearly.com) — *AI School for Everyday People*
-A school built for real people — no jargon, no tech background required, no overwhelm. Practical AI lessons you can put to work right away. I also built a suite of AI tools that *do things for you*, in plain English, so you don't have to know how any of it works.
-`TypeScript` `Supabase` `AI Tools`
+The platform runs on Next.js, TypeScript, Supabase, and Stripe. The [explanation tool](https://github.com/llamakid/clearlyai/blob/main/app/api/tools/explain/route.ts) calls Claude, tracks daily usage, and falls back to a readable answer if the model returns invalid JSON.
 
----
+[Explore the source code](https://github.com/llamakid/clearlyai)
 
-### [XO Fun](https://apps.apple.com/us/app/xo-fun-tic-tac-toe/id6777161553) — *Tic Tac Toe for Kids & Families*
-A clean, calm two-player Tic Tac Toe app. One device, two players, nothing to learn. No accounts, no internet required. Built for families who just want to play.
-`Swift` `SwiftUI` `iOS`
+## Other selected work
 
----
+- **Genentech · Investigational Therapies Hub** — I designed the React and TypeScript app around JSON content so the team could update molecule and clinical trial data independently of the interface.
+- **Bigtincan · Sales enablement** — I integrated Veeva CRM and Vault into AI-assisted sales apps for global pharmaceutical teams.
+- **[XO Fun](https://apps.apple.com/us/app/xo-fun-tic-tac-toe/id6777161553)** — A SwiftUI tic-tac-toe game I made for families. Two players share one device and can play offline without an account.
 
-### Genentech — *Investigational Therapies Hub*
-Enterprise React app for exploring Molecules & Clinical Trials. JSON-driven content architecture powering internal pharma research tools.
-`React` `TypeScript` `JSON-driven content`
+## Tools I use
 
----
+- **AI** · Claude, OpenAI, MCP, context engineering, custom GPTs
+- **Web** · TypeScript, React, Next.js, Node.js, Python, PHP, Laravel, Tailwind CSS
+- **Data and platforms** · Supabase, Firebase, Vercel, Craft CMS, Payload
 
-### BigTinCan — *AI-Driven Sales Enablement*
-Pharma sales apps integrating Veeva CRM/Vault with AI-assisted workflows. Built for global field teams.
-`React` `TypeScript` `Veeva CRM/Vault`
+## Let's talk
 
----
-
-## 🛠️ Stack
-
-**Languages & Frameworks**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
-
-**CMS & Platforms**
-
-![Craft CMS](https://img.shields.io/badge/Craft_CMS-E5422B?style=flat&logo=craft-cms&logoColor=white)
-![Payload](https://img.shields.io/badge/Payload-000000?style=flat&logo=payloadcms&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
-
-**AI & Tooling**
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-
----
-
-## 📫 Let's Talk
-
-Not actively looking, but always open to a conversation — especially around AI, full-stack work, or interesting products.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathanguy/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-llamakid.com-111?style=flat)](https://llamakid.com)
-[![Email](https://img.shields.io/badge/Email-thatn8guy@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:thatn8guy@gmail.com)
-
----
-
-*14+ years building for the web — from GE and the NFL to pharma enterprises to indie AI projects.*
+I enjoy comparing notes on AI agents, full-stack development, and how distributed teams build software across time zones. [Say hello on LinkedIn](https://www.linkedin.com/in/nathanguy/).
