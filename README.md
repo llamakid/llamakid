@@ -28,8 +28,8 @@ The platform runs on Next.js, TypeScript, Supabase, and Stripe. The [explanation
 
 ## Tools I use
 
-- **AI** · Claude, OpenAI, MCP, context engineering, custom GPTs
-- **Web** · TypeScript, React, Next.js, Node.js, Python, PHP, Laravel, Tailwind CSS
+- **AI** · Claude, OpenAI, MCP, context engineering, harness engineering
+- **Web** · TypeScript, React, Next.js, Node.js, Python, PHP, Laravel, Tailwind CSS, Go, Postgress
 - **Data and platforms** · Supabase, Firebase, Vercel, Craft CMS, Payload
 
 ## Let's talk
